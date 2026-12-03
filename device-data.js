@@ -92,5 +92,6 @@ const DEVICE_DATA = [
     { id: "A312", certNo: "RP-A114002",             deviceName: "火警中繼器",             manufacturer: "HOCHIKI",         model: "CMA-ABW2040(OP)" },
     { id: "A310", certNo: "RP-A115001",             deviceName: "火警中繼器",             manufacturer: "HOCHIKI",         model: "CMA-ABW510(OP)" },
     { id: "A311", certNo: "RP-A115002",             deviceName: "火警中繼器",             manufacturer: "HOCHIKI",         model: "CMA-ABW1020(OP)" },
-    { id: "C103", certNo: "FD-A115009",             deviceName: "火警探測器",             manufacturer: "HOCHIKI",         model: "DFV-1W70KA-J-WI" }
+    { id: "C103", certNo: "FD-A115009",             deviceName: "火警探測器",             manufacturer: "HOCHIKI",         model: "DFV-1W70KA-J-WI" },
+    { id: "C211", certNo: "FD-A115020",             deviceName: "火警探測器",             manufacturer: "HOCHIKI",         model: "DFV-A135-U-WI" }
 ];
